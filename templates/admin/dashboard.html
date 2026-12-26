@@ -1,0 +1,16 @@
+{% extends "admin/base.html" %}{% block content %}
+<h1>Dashboard</h1>
+<div class="stats">
+  <div class="card">Questions<b>{{ total }}</b></div>
+  <div class="card">Gemini answers<b>{{ ai }}</b></div>
+  <div class="card">Offline answers<b>{{ offline }}</b></div>
+  <div class="card">Saved answers<b>{{ entries }}</b></div>
+</div>
+<div class="card"><h2>Questions by day</h2>
+  {% for day, count in days %}<p class="bar"><span>{{ day }}</span><i style="width:{{ 60 * count / peak }}%"></i>{{ count }}</p>
+  {% else %}<p>No questions yet. Ask one in the user app.</p>{% endfor %}
+</div>
+<div class="card"><h2>Most asked</h2>
+  {% for question, count in top %}<p>{{ question }} ({{ count }})</p>{% else %}<p>Nothing yet.</p>{% endfor %}
+</div>
+{% endblock %}

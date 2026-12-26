@@ -1,0 +1,22 @@
+{% extends "admin/base.html" %}{% block content %}
+<h1>Answers</h1>
+<form method="post" class="card">
+  <h2>{{ "Edit answer" if edit else "Add answer" }}</h2>
+  <input type="hidden" name="csrf" value="{{ session.csrf }}"><input type="hidden" name="old" value="{{ edit.question }}">
+  <label>Category<select name="category"><option value="tasks">Tasks</option><option value="policies" {{ "selected" if edit.category == "policies" }}>Policies</option></select></label>
+  <label>Question<input name="question" value="{{ edit.question }}" required></label>
+  <label>Answer<textarea name="answer" rows="3" required>{{ edit.answer }}</textarea></label>
+  <label class="check"><input type="checkbox" name="verified" {{ "checked" if edit.verified }}> Checked with official information</label>
+  <button class="btn">Save answer</button>
+</form>
+{% for e in items %}
+<div class="card">
+  <h2>{{ e.question }}</h2><p>{{ e.answer }}</p>
+  <small>{{ e.category }}, {{ "verified" if e.verified else "not verified" }}</small>
+  <p><a href="{{ url_for('admin.answers', edit=e.question) }}">Edit</a></p>
+  <details><summary>Delete</summary>
+    <form method="post"><input type="hidden" name="csrf" value="{{ session.csrf }}"><input type="hidden" name="old" value="{{ e.question }}"><button class="btn" name="delete">Yes, delete</button></form>
+  </details>
+</div>
+{% endfor %}
+{% endblock %}

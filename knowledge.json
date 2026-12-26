@@ -1,0 +1,107 @@
+[
+  {
+    "category": "tasks",
+    "question": "Chatbot for Intern Queries task",
+    "answer": "Build a GenAI chatbot with NLU, connected to a knowledge base, supporting FAQs and task guidelines. Listed tools: Rasa, Dialogflow, OpenAI API, Flask.",
+    "keywords": [
+      "chatbot",
+      "intern",
+      "queries",
+      "guidelines"
+    ],
+    "verified": true
+  },
+  {
+    "category": "tasks",
+    "question": "AI Personalized Learning Assistant task",
+    "answer": "Build an AI tutor with dynamic lesson planning, question answering and progress tracking. Tools: Next.js, OpenAI API, Firebase.",
+    "keywords": [
+      "learning",
+      "assistant",
+      "tutor"
+    ],
+    "verified": true
+  },
+  {
+    "category": "tasks",
+    "question": "Generative AI Mock Interviewer task",
+    "answer": "Build an AI interviewer with adaptive questions, answer analysis and feedback. Tools: Next.js, OpenAI API, Firebase.",
+    "keywords": [
+      "mock",
+      "interview",
+      "interviewer"
+    ],
+    "verified": true
+  },
+  {
+    "category": "tasks",
+    "question": "AI Resume Evaluator task",
+    "answer": "Accept PDF or DOCX resumes and suggest improvements. Tools: Python, OpenAI API, LangChain, Flask.",
+    "keywords": [
+      "resume",
+      "cv",
+      "evaluator"
+    ],
+    "verified": true
+  },
+  {
+    "category": "tasks",
+    "question": "AI Career Path Recommender task",
+    "answer": "Suggest learning paths and job roles from skills and interests, and track progress. Tools: Python, TensorFlow, OpenAI API.",
+    "keywords": [
+      "career",
+      "path",
+      "recommender"
+    ],
+    "verified": true
+  },
+  {
+    "category": "policies",
+    "question": "How do I submit a task on the portal?",
+    "answer": "Open the task on the portal, read the Guidelines tab, then use Submit Work or Start Submission.",
+    "keywords": [
+      "submit",
+      "submission",
+      "upload",
+      "portal",
+      "task"
+    ],
+    "verified": true
+  },
+  {
+    "category": "policies",
+    "question": "How do I apply for an internship?",
+    "answer": "EXAMPLE: Apply through the official Internee.pk website by choosing a field and filling in the application form.",
+    "keywords": [
+      "apply",
+      "application",
+      "join",
+      "register",
+      "internship"
+    ],
+    "verified": true
+  },
+  {
+    "category": "policies",
+    "question": "When do I get my certificate?",
+    "answer": "The certificate is given after completing 4 tasks.",
+    "keywords": [
+      "certificate",
+      "completion",
+      "tasks"
+    ],
+    "verified": true
+  },
+  {
+    "category": "policies",
+    "question": "What is the late submission policy?",
+    "answer": "EXAMPLE: The late submission rule has not been added yet. Please ask support.",
+    "keywords": [
+      "late",
+      "deadline",
+      "delay",
+      "extension"
+    ],
+    "verified": true
+  }
+]

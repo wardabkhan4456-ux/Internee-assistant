@@ -1,0 +1,6 @@
+{% extends "admin/base.html" %}{% block content %}
+<h1>Chat history</h1>
+{% for c in chats %}
+<div class="card"><small>{{ c.time }}, {{ c.source }}</small><h2>{{ c.question }}</h2><p>{{ c.answer }}</p></div>
+{% else %}<p>No chats yet.</p>{% endfor %}
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "admin/base.html" %}{% block content %}
+<form method="post" class="card login">
+  <img src="/static/images/bot.svg" alt="" width="64">
+  <h1>Admin log in</h1>
+  <input type="hidden" name="csrf" value="{{ session.csrf }}">
+  <label>Username<input name="username" autocomplete="username" required></label>
+  <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+  <button class="btn">Log in</button>
+</form>
+{% endblock %}
